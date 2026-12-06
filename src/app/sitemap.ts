@@ -15,6 +15,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: base, lastModified: LAST_MODIFIED, changeFrequency: "daily", priority: 1 },
     {
+      url: `${base}/start`,
+      lastModified: LAST_MODIFIED,
+      changeFrequency: "weekly",
+      priority: 0.7,
+    },
+    {
       url: `${base}/sponsors`,
       lastModified: LAST_MODIFIED,
       changeFrequency: "monthly",
