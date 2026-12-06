@@ -7,13 +7,22 @@ import { getUseCaseBySlug, usecases } from "@/data/usecases";
 import { SponsorRecBadge } from "@/components/SponsorRecBadge";
 import { UsecaseFaq } from "@/components/UsecaseFaq";
 import { recForUseCase } from "@/data/sponsors";
+import { RelatedCombos } from "./RelatedCombos";
 import { UseCaseActions } from "./UseCaseActions";
 import { UseCaseNarrative } from "./UseCaseNarrative";
 
 type Props = { params: Promise<{ slug: string }> };
 
-export async function generateStaticParams() {
-  return usecases.map((u) => ({ slug: u.slug }));
+/**
+ * Cache Components rejects `generateStaticParams` returning [] and rejects
+ * `dynamicParams` / `revalidate`. One real slug is prerendered so the route
+ * can be validated. `ensureStatic = "navigation"` makes every other slug
+ * wait on first request, then stores the finished page in the ISR cache.
+ */
+export const ensureStatic = "navigation";
+
+export function generateStaticParams() {
+  return [{ slug: usecases[0].slug }];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -130,6 +139,8 @@ export default async function UseCaseDetailPage({ params }: Props) {
       </section>
 
       <UsecaseFaq slug={usecase.slug} />
+
+      <RelatedCombos slug={usecase.slug} />
     </div>
   );
 }

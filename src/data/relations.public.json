@@ -1,0 +1,1146 @@
+{
+  "version": 1,
+  "status": "draft",
+  "updatedAt": "2026-12-05T20:30:00-08:00",
+  "note": "内部索引：public 全集 + internal 边/备注。public 产物由 validate.py 从本文件过滤生成（只取 visibility=public 的边与被引用实体，去掉全部 internal 元数据）。",
+  "entities": [
+    {
+      "id": "usecase:xiaohongshu-note-batch-agent",
+      "type": "usecase",
+      "site": "agent",
+      "url": "https://agent.eastoracle.top/usecase/xiaohongshu-note-batch-agent",
+      "title": "小红书种草笔记批量选题与初稿",
+      "topics": [
+        "xiaohongshu",
+        "content-strategy",
+        "compliance-precheck"
+      ]
+    },
+    {
+      "id": "usecase:xiaohongshu-notes-to-skills",
+      "type": "usecase",
+      "site": "agent",
+      "url": "https://agent.eastoracle.top/usecase/xiaohongshu-notes-to-skills",
+      "title": "刷小红书笔记并蒸馏成可复用技能",
+      "topics": [
+        "xiaohongshu",
+        "knowledge-base"
+      ]
+    },
+    {
+      "id": "usecase:produce-short-wechat-videos-with-openclaw-agents",
+      "type": "usecase",
+      "site": "agent",
+      "url": "https://agent.eastoracle.top/usecase/produce-short-wechat-videos-with-openclaw-agents",
+      "title": "用 OpenClaw 给微信视频号做短视频，约十五分钟出一条",
+      "topics": [
+        "short-video",
+        "wechat-channels",
+        "video-captions"
+      ]
+    },
+    {
+      "id": "usecase:daily-social-trending-refs",
+      "type": "usecase",
+      "site": "agent",
+      "url": "https://agent.eastoracle.top/usecase/daily-social-trending-refs",
+      "title": "每日社媒热帖汇总成选题参考",
+      "topics": [
+        "self-media",
+        "trending-topics",
+        "content-strategy"
+      ]
+    },
+    {
+      "id": "usecase:interview-repurpose-content-pack",
+      "type": "usecase",
+      "site": "agent",
+      "url": "https://agent.eastoracle.top/usecase/interview-repurpose-content-pack",
+      "title": "客户访谈改写成多形态内容",
+      "topics": [
+        "self-media",
+        "content-repurposing"
+      ]
+    },
+    {
+      "id": "usecase:weekly-marketing-newsletter-agent",
+      "type": "usecase",
+      "site": "agent",
+      "url": "https://agent.eastoracle.top/usecase/weekly-marketing-newsletter-agent",
+      "title": "自动调研并起草每周营销 Newsletter",
+      "topics": [
+        "self-media",
+        "newsletter",
+        "social-media"
+      ]
+    },
+    {
+      "id": "usecase:wecom-customer-faq-bot",
+      "type": "usecase",
+      "site": "agent",
+      "url": "https://agent.eastoracle.top/usecase/wecom-customer-faq-bot",
+      "title": "企微客户常见问题自动应答",
+      "topics": [
+        "wecom-cs",
+        "wecom",
+        "faq-bot"
+      ]
+    },
+    {
+      "id": "usecase:wecom-customer-session-triage-draft",
+      "type": "usecase",
+      "site": "agent",
+      "url": "https://agent.eastoracle.top/usecase/wecom-customer-session-triage-draft",
+      "title": "企微客户会话分拣与回复草稿",
+      "topics": [
+        "wecom-cs",
+        "wecom",
+        "ticket-triage"
+      ]
+    },
+    {
+      "id": "usecase:coze-wechat-service-bot",
+      "type": "usecase",
+      "site": "agent",
+      "url": "https://agent.eastoracle.top/usecase/coze-wechat-service-bot",
+      "title": "扣子搭建微信服务号咨询 Bot",
+      "topics": [
+        "wecom-cs",
+        "faq-bot"
+      ]
+    },
+    {
+      "id": "usecase:solo-company-agent-departments",
+      "type": "usecase",
+      "site": "agent",
+      "url": "https://agent.eastoracle.top/usecase/solo-company-agent-departments",
+      "title": "一人公司用多 Agent 部门运转",
+      "topics": [
+        "role-persona",
+        "agent-department"
+      ]
+    },
+    {
+      "id": "role:marketing/marketing-xiaohongshu-operator",
+      "type": "role",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/agents/marketing/marketing-xiaohongshu-operator",
+      "title": "小红书运营专家",
+      "topics": [
+        "xiaohongshu",
+        "content-strategy"
+      ]
+    },
+    {
+      "id": "role:marketing/marketing-xiaohongshu-specialist",
+      "type": "role",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/agents/marketing/marketing-xiaohongshu-specialist",
+      "title": "小红书专家",
+      "topics": [
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "role:marketing/marketing-douyin-strategist",
+      "type": "role",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/agents/marketing/marketing-douyin-strategist",
+      "title": "抖音策略师",
+      "topics": [
+        "short-video",
+        "douyin",
+        "video-script"
+      ]
+    },
+    {
+      "id": "role:marketing/marketing-short-video-editing-coach",
+      "type": "role",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/agents/marketing/marketing-short-video-editing-coach",
+      "title": "短视频剪辑指导师",
+      "topics": [
+        "short-video",
+        "video-editing"
+      ]
+    },
+    {
+      "id": "role:design/design-video-prompt-engineer",
+      "type": "role",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/agents/design/design-video-prompt-engineer",
+      "title": "视频提示词工程师",
+      "topics": [
+        "short-video",
+        "ai-video-generation"
+      ]
+    },
+    {
+      "id": "role:marketing/marketing-content-creator",
+      "type": "role",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/agents/marketing/marketing-content-creator",
+      "title": "内容创作者",
+      "topics": [
+        "self-media",
+        "content-strategy"
+      ]
+    },
+    {
+      "id": "role:marketing/marketing-wechat-official-account",
+      "type": "role",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/agents/marketing/marketing-wechat-official-account",
+      "title": "微信公众号管理",
+      "topics": [
+        "self-media",
+        "wechat-official-account"
+      ]
+    },
+    {
+      "id": "role:marketing/marketing-social-media-strategist",
+      "type": "role",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/agents/marketing/marketing-social-media-strategist",
+      "title": "社交媒体策略师",
+      "topics": [
+        "self-media",
+        "social-media"
+      ]
+    },
+    {
+      "id": "role:support/support-support-responder",
+      "type": "role",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/agents/support/support-support-responder",
+      "title": "客服响应者",
+      "topics": [
+        "wecom-cs",
+        "customer-support"
+      ]
+    },
+    {
+      "id": "role:marketing/marketing-private-domain-operator",
+      "type": "role",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/agents/marketing/marketing-private-domain-operator",
+      "title": "私域流量运营师",
+      "topics": [
+        "wecom-cs",
+        "wecom",
+        "private-domain"
+      ]
+    },
+    {
+      "id": "prompt:viral-video-analyzer-for-tiktok-and-xiaohongshu",
+      "type": "prompt",
+      "site": "prompts",
+      "url": "https://prompts.eastoracle.top/prompts/cmw8na81g0980mj54a1okpe1n_viral-video-analyzer-for-tiktok-and-xiaohongshu",
+      "title": "TikTok和小红书爆款视频分析器",
+      "topics": [
+        "xiaohongshu",
+        "short-video"
+      ],
+      "ref": {
+        "cuid": "cmw8na81g0980mj54a1okpe1n"
+      }
+    },
+    {
+      "id": "prompt:review-the-social-media-content",
+      "type": "prompt",
+      "site": "prompts",
+      "url": "https://prompts.eastoracle.top/prompts/cmw8na4p005zcmj54dzqh2aa2_review-the-social-media-content",
+      "title": "审核社交媒体内容",
+      "topics": [
+        "social-media",
+        "self-media"
+      ],
+      "ref": {
+        "cuid": "cmw8na4p005zcmj54dzqh2aa2"
+      }
+    },
+    {
+      "id": "prompt:ugc-style-tiktok-script-generator-for-gen-z-skincare",
+      "type": "prompt",
+      "site": "prompts",
+      "url": "https://prompts.eastoracle.top/prompts/cmw8na6u80804mj54xqzspl4s_ugc-style-tiktok-script-generator-for-gen-z-skincare",
+      "title": "面向Z世代的UGC风格TikTok脚本生成器",
+      "topics": [
+        "short-video",
+        "video-script"
+      ],
+      "ref": {
+        "cuid": "cmw8na6u80804mj54xqzspl4s"
+      }
+    },
+    {
+      "id": "prompt:viral-youtube-shorts-prompt-optimizer",
+      "type": "prompt",
+      "site": "prompts",
+      "url": "https://prompts.eastoracle.top/prompts/cmw8na1s302t4mj54fme4qoli_viral-youtube-shorts-prompt-optimizer",
+      "title": "病毒式YouTube Shorts提示词优化器",
+      "topics": [
+        "short-video",
+        "ai-video-generation"
+      ],
+      "ref": {
+        "cuid": "cmw8na1s302t4mj54fme4qoli"
+      }
+    },
+    {
+      "id": "prompt:youtube-script-engine-high-retention",
+      "type": "prompt",
+      "site": "prompts",
+      "url": "https://prompts.eastoracle.top/prompts/cmw8na3tz053cmj5461zn71qn_youtube-script-engine-high-retention",
+      "title": "YouTube 脚本引擎 — 高留存",
+      "topics": [
+        "video-script",
+        "youtube"
+      ],
+      "ref": {
+        "cuid": "cmw8na3tz053cmj5461zn71qn"
+      }
+    },
+    {
+      "id": "prompt:tiktok-video-style-prompt-generator",
+      "type": "prompt",
+      "site": "prompts",
+      "url": "https://prompts.eastoracle.top/prompts/cmw8na28r03a8mj54bhbxnbbn_tiktok-video-style-prompt-generator",
+      "title": "TikTok 视频风格提示词生成器",
+      "topics": [
+        "short-video",
+        "ai-video-generation"
+      ],
+      "ref": {
+        "cuid": "cmw8na28r03a8mj54bhbxnbbn"
+      }
+    },
+    {
+      "id": "prompt:youtube-channel-audit-expert",
+      "type": "prompt",
+      "site": "prompts",
+      "url": "https://prompts.eastoracle.top/prompts/cmw8na3h504ocmj54dy4jrrxp_youtube-channel-audit-expert",
+      "title": "YouTube 频道审计专家",
+      "topics": [
+        "self-media",
+        "youtube",
+        "seo"
+      ],
+      "ref": {
+        "cuid": "cmw8na3h504ocmj54dy4jrrxp"
+      }
+    },
+    {
+      "id": "prompt:gen-z-content-online-sales-prompt-generator",
+      "type": "prompt",
+      "site": "prompts",
+      "url": "https://prompts.eastoracle.top/prompts/cmw8na5ox06wwmj54ake85fjt_gen-z-content-online-sales-prompt-generator",
+      "title": "Z 世代内容与线上销售提示词生成器",
+      "topics": [
+        "self-media",
+        "short-video"
+      ],
+      "ref": {
+        "cuid": "cmw8na5ox06wwmj54ake85fjt"
+      }
+    },
+    {
+      "id": "prompt:customer-support-reply-drafter-empathy-policy",
+      "type": "prompt",
+      "site": "prompts",
+      "url": "https://prompts.eastoracle.top/prompts/cmw8na28i039wmj543awe7rsk_customer-support-reply-drafter-empathy-policy",
+      "title": "客服回复起草器（共情 + 政策）",
+      "topics": [
+        "customer-support",
+        "wecom-cs"
+      ],
+      "ref": {
+        "cuid": "cmw8na28i039wmj543awe7rsk"
+      }
+    },
+    {
+      "id": "prompt:customer-complaint-reply-system",
+      "type": "prompt",
+      "site": "prompts",
+      "url": "https://prompts.eastoracle.top/prompts/cmw8na3rl050kmj54sa3rd46b_customer-complaint-reply-system",
+      "title": "客户投诉回复系统",
+      "topics": [
+        "customer-support",
+        "wecom-cs"
+      ],
+      "ref": {
+        "cuid": "cmw8na3rl050kmj54sa3rd46b"
+      }
+    },
+    {
+      "id": "skillpkg:jimliu/baoyu-skills/baoyu-xhs-images",
+      "type": "skillpkg",
+      "site": "skills",
+      "url": "https://skills.eastoracle.top/skills/jimliu/baoyu-skills/baoyu-xhs-images",
+      "title": "Baoyu xhs 图像",
+      "topics": [
+        "xiaohongshu",
+        "image-cards"
+      ]
+    },
+    {
+      "id": "skillpkg:heygen-com/hyperframes/hyperframes",
+      "type": "skillpkg",
+      "site": "skills",
+      "url": "https://skills.eastoracle.top/skills/heygen-com/hyperframes/hyperframes",
+      "title": "HyperFrames 视频",
+      "topics": [
+        "short-video",
+        "video-editing"
+      ]
+    },
+    {
+      "id": "skillpkg:remotion-dev/skills/remotion-captions",
+      "type": "skillpkg",
+      "site": "skills",
+      "url": "https://skills.eastoracle.top/skills/remotion-dev/skills/remotion-captions",
+      "title": "Remotion 字幕",
+      "topics": [
+        "short-video",
+        "video-captions"
+      ]
+    },
+    {
+      "id": "skillpkg:heygen-com/hyperframes/embedded-captions",
+      "type": "skillpkg",
+      "site": "skills",
+      "url": "https://skills.eastoracle.top/skills/heygen-com/hyperframes/embedded-captions",
+      "title": "嵌入式字幕",
+      "topics": [
+        "short-video",
+        "video-captions"
+      ]
+    },
+    {
+      "id": "skillpkg:coreyhaines31/marketingskills/social-content",
+      "type": "skillpkg",
+      "site": "skills",
+      "url": "https://skills.eastoracle.top/skills/coreyhaines31/marketingskills/social-content",
+      "title": "社交内容运营",
+      "topics": [
+        "self-media",
+        "social-media"
+      ]
+    },
+    {
+      "id": "skillpkg:coreyhaines31/marketingskills/content-strategy",
+      "type": "skillpkg",
+      "site": "skills",
+      "url": "https://skills.eastoracle.top/skills/coreyhaines31/marketingskills/content-strategy",
+      "title": "内容策略",
+      "topics": [
+        "self-media",
+        "content-strategy"
+      ]
+    },
+    {
+      "id": "gangce.skill:xiaohongshu-note",
+      "type": "gangce.skill",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/skills/xiaohongshu-note",
+      "title": "小红书笔记骨架",
+      "topics": [
+        "xiaohongshu",
+        "content-strategy"
+      ]
+    },
+    {
+      "id": "gangce.skill:douyin-open",
+      "type": "gangce.skill",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/skills/douyin-open",
+      "title": "短视频开头三秒",
+      "topics": [
+        "short-video",
+        "douyin",
+        "video-script"
+      ]
+    },
+    {
+      "id": "gangce.skill:wechat-outline",
+      "type": "gangce.skill",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/skills/wechat-outline",
+      "title": "公众号大纲",
+      "topics": [
+        "wechat-official-account",
+        "self-media"
+      ]
+    },
+    {
+      "id": "gangce.skill:pool-support-brief",
+      "type": "gangce.skill",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/skills/pool-support-brief",
+      "title": "支持部范围简报",
+      "topics": [
+        "customer-support"
+      ]
+    },
+    {
+      "id": "gangce.skill:pool-support-review",
+      "type": "gangce.skill",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/skills/pool-support-review",
+      "title": "支持部交付核对",
+      "topics": [
+        "customer-support"
+      ]
+    },
+    {
+      "id": "gangce.mission:wednesday-xhs",
+      "type": "gangce.mission",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/missions/wednesday-xhs",
+      "title": "周三小红书选题三则",
+      "topics": [
+        "xiaohongshu"
+      ]
+    },
+    {
+      "id": "gangce.mission:tuesday-wechat",
+      "type": "gangce.mission",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/missions/tuesday-wechat",
+      "title": "周二公众号大纲",
+      "topics": [
+        "wechat-official-account",
+        "self-media"
+      ]
+    },
+    {
+      "id": "gangce.mission:pool-support-weekly",
+      "type": "gangce.mission",
+      "site": "agents",
+      "url": "https://agents.eastoracle.top/missions/pool-support-weekly",
+      "title": "支持部周核对",
+      "topics": [
+        "customer-support"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "usecase:xiaohongshu-note-batch-agent",
+      "to": "role:marketing/marketing-xiaohongshu-operator",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例摘要写明生成选题池、标题变体与正文骨架并按平台规范自检；岗位页描述为写笔记结构并只用已核实事实，二者都是笔记骨架。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:xiaohongshu-note-batch-agent",
+      "to": "role:marketing/marketing-xiaohongshu-specialist",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "两页都以小红书内容创作为主题；岗位页偏趋势与社区互动策略。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:xiaohongshu-notes-to-skills",
+      "to": "usecase:xiaohongshu-note-batch-agent",
+      "relation": "same_topic",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "两条都围绕小红书笔记；前者摘要写明只做摘要技能化、不自动发帖、不抄原文。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:xiaohongshu-note-batch-agent",
+      "to": "prompt:viral-video-analyzer-for-tiktok-and-xiaohongshu",
+      "relation": "related_prompt",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "提示词标题与简介写明分析 TikTok 与小红书视频爆火因素，对象是视频而非图文，仅作选题参考。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:xiaohongshu-note-batch-agent",
+      "to": "prompt:review-the-social-media-content",
+      "relation": "related_prompt",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "简介为以社媒经理视角审阅内容，可对应用例里的表述自检环节，但并非小红书专用。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:xiaohongshu-note-batch-agent",
+      "to": "skillpkg:jimliu/baoyu-skills/baoyu-xhs-images",
+      "relation": "related_skillpkg",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "技能页描述为生成信息图卡片系列，名称含 xhs，用于图文包的配图环节。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "role:marketing/marketing-xiaohongshu-operator",
+      "to": "gangce.skill:xiaohongshu-note",
+      "relation": "related_inline_skill",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "该岗位详情页「相关技能」区直接链到此站内模板。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "role:marketing/marketing-xiaohongshu-operator",
+      "to": "gangce.mission:wednesday-xhs",
+      "relation": "related_mission",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "该岗位详情页「相关任务」区直接链到此站内任务模板，模板写明不代发、不承诺流量。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:produce-short-wechat-videos-with-openclaw-agents",
+      "to": "role:marketing/marketing-douyin-strategist",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例是用 Agent 编排做微信视频号短视频；岗位页描述为写短视频开头与脚本结构。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:produce-short-wechat-videos-with-openclaw-agents",
+      "to": "role:marketing/marketing-short-video-editing-coach",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例涉及短视频制作链路；岗位页描述为短视频剪辑全链路教练。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:produce-short-wechat-videos-with-openclaw-agents",
+      "to": "skillpkg:remotion-dev/skills/remotion-captions",
+      "relation": "related_skillpkg",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例摘要提到用 Remotion 渲染；技能页描述为在 Remotion 项目里做字幕转录与显示。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:produce-short-wechat-videos-with-openclaw-agents",
+      "to": "skillpkg:heygen-com/hyperframes/hyperframes",
+      "relation": "related_skillpkg",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "技能页描述为用 HTML 渲染成视频，涵盖竖屏等形态。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:produce-short-wechat-videos-with-openclaw-agents",
+      "to": "prompt:tiktok-video-style-prompt-generator",
+      "relation": "related_prompt",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "简介为按 TikTok 链接生成可复现该类视频的提示词，偏 AI 生视频。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "role:marketing/marketing-douyin-strategist",
+      "to": "gangce.skill:douyin-open",
+      "relation": "related_inline_skill",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "该岗位详情页「相关技能」区直接链到此站内模板，模板描述为写短视频开头画面与第一句话。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:daily-social-trending-refs",
+      "to": "role:marketing/marketing-content-creator",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例是把热帖线索汇总成选题参考；岗位页描述为多平台内容策划与创作。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:interview-repurpose-content-pack",
+      "to": "role:marketing/marketing-content-creator",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例摘要为一次访谈产出博客、短帖与 newsletter 草稿包，需人审后发，对应多形态内容创作。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:weekly-marketing-newsletter-agent",
+      "to": "role:marketing/marketing-social-media-strategist",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例摘要含社媒脚本草稿；岗位页描述侧重 LinkedIn、Twitter 等职业社交平台，国内平台覆盖有限。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:daily-social-trending-refs",
+      "to": "role:marketing/marketing-wechat-official-account",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例产出为选题参考；岗位页描述为给公众号定读者问题、论点与三段正文，衔接点是选题。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:weekly-marketing-newsletter-agent",
+      "to": "prompt:review-the-social-media-content",
+      "relation": "related_prompt",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "简介为审阅社媒内容，可用于草稿发布前的人审环节。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:daily-social-trending-refs",
+      "to": "prompt:youtube-channel-audit-expert",
+      "relation": "related_prompt",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "简介为 YouTube 频道审计与内容缺口识别，平台限定 YouTube。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:interview-repurpose-content-pack",
+      "to": "prompt:gen-z-content-online-sales-prompt-generator",
+      "relation": "related_prompt",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "简介为面向 TikTok、Reels 与线上销售的可复用主提示，偏销售向。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:weekly-marketing-newsletter-agent",
+      "to": "skillpkg:coreyhaines31/marketingskills/social-content",
+      "relation": "related_skillpkg",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "技能页描述为创作、排期并优化 LinkedIn、X、Instagram、TikTok、Facebook 的社交内容，不含国内平台。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:daily-social-trending-refs",
+      "to": "skillpkg:coreyhaines31/marketingskills/content-strategy",
+      "relation": "related_skillpkg",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "技能页描述为规划选题、主题集群与编辑日历。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "role:marketing/marketing-content-creator",
+      "to": "gangce.skill:xiaohongshu-note",
+      "relation": "related_inline_skill",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "该岗位详情页「相关技能」区直接链到此站内模板。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "role:marketing/marketing-content-creator",
+      "to": "gangce.skill:wechat-outline",
+      "relation": "related_inline_skill",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "该岗位详情页「相关技能」区直接链到此站内模板。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "role:marketing/marketing-content-creator",
+      "to": "gangce.mission:tuesday-wechat",
+      "relation": "related_mission",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "该岗位详情页「相关任务」区直接链到此站内任务模板，模板写明不代发。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:wecom-customer-faq-bot",
+      "to": "role:support/support-support-responder",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例摘要为把 FAQ 与工单知识接入企微侧边栏；岗位页描述为多渠道客户支持。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:wecom-customer-session-triage-draft",
+      "to": "role:support/support-support-responder",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例摘要为企微会话意图分拣与回复草稿、人工确认后发送；岗位页为客户支持专家。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:wecom-customer-faq-bot",
+      "to": "role:marketing/marketing-private-domain-operator",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "岗位页描述为企业微信私域体系搭建，偏运营而非答疑，仅作互补。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:wecom-customer-session-triage-draft",
+      "to": "prompt:customer-support-reply-drafter-empathy-policy",
+      "relation": "related_prompt",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "简介为起草既温暖又准确且符合政策的客服回复，对应用例的回复草稿环节。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:wecom-customer-session-triage-draft",
+      "to": "prompt:customer-complaint-reply-system",
+      "relation": "related_prompt",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "简介为为不满客户设计冷静专业的回复，对应用例的回复草稿环节。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "role:support/support-support-responder",
+      "to": "gangce.skill:pool-support-brief",
+      "relation": "related_inline_skill",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "该岗位详情页「相关技能」区直接链到此站内模板。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "role:support/support-support-responder",
+      "to": "gangce.skill:pool-support-review",
+      "relation": "related_inline_skill",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "该岗位详情页「相关技能」区直接链到此站内模板。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "role:support/support-support-responder",
+      "to": "gangce.mission:pool-support-weekly",
+      "relation": "related_mission",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "该岗位详情页「相关任务」区直接链到此站内任务模板，模板写明到点不会自动运行。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:solo-company-agent-departments",
+      "to": "role:marketing/marketing-xiaohongshu-operator",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例摘要为把内容、客服、研发等角色拆成常驻 Agent 部门；岗位页提供可复制的完整人设 Markdown。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:solo-company-agent-departments",
+      "to": "role:marketing/marketing-douyin-strategist",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "同上；该岗位页为内容类角色，页面有人设全文与复制入口。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:solo-company-agent-departments",
+      "to": "role:support/support-support-responder",
+      "relation": "related_role",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "同上；该岗位页为客服类角色，页面有人设全文与复制入口。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    },
+    {
+      "from": "usecase:produce-short-wechat-videos-with-openclaw-agents",
+      "to": "skillpkg:heygen-com/hyperframes/embedded-captions",
+      "relation": "related_skillpkg",
+      "visibility": "public",
+      "confidence": "heuristic",
+      "note": "用例做的是视频号短视频；技能页描述为给已有口播视频加字幕且不改原片。",
+      "updatedAt": "2026-12-05T20:00:00-08:00"
+    }
+  ],
+  "bundles": [
+    {
+      "id": "bundle:xhs-seed-notes",
+      "title": "小红书种草图文包",
+      "queryExamples": [
+        "给新品做一版小红书种草图文包",
+        "批量出小红书选题、标题和正文骨架",
+        "小红书笔记配图卡片怎么做",
+        "小红书种草笔记发布前怎么自检表述"
+      ],
+      "topics": [
+        "xiaohongshu",
+        "content-strategy",
+        "image-cards",
+        "compliance-precheck"
+      ],
+      "matched": {
+        "usecases": [
+          "usecase:xiaohongshu-note-batch-agent",
+          "usecase:xiaohongshu-notes-to-skills"
+        ],
+        "roles": [
+          "role:marketing/marketing-xiaohongshu-operator",
+          "role:marketing/marketing-xiaohongshu-specialist"
+        ]
+      },
+      "enablers": [
+        {
+          "id": "prompt:viral-video-analyzer-for-tiktok-and-xiaohongshu",
+          "note": "提示词标题与简介写明分析 TikTok 与小红书视频爆火因素，对象是视频而非图文，仅作选题参考。"
+        },
+        {
+          "id": "prompt:review-the-social-media-content",
+          "note": "简介为以社媒经理视角审阅内容，可对应用例里的表述自检环节，但并非小红书专用。"
+        },
+        {
+          "id": "skillpkg:jimliu/baoyu-skills/baoyu-xhs-images",
+          "note": "技能页描述为生成信息图卡片系列，名称含 xhs，用于图文包的配图环节。"
+        },
+        {
+          "id": "gangce.skill:xiaohongshu-note",
+          "note": "该岗位详情页「相关技能」区直接链到此站内模板。"
+        },
+        {
+          "id": "gangce.mission:wednesday-xhs",
+          "note": "该岗位详情页「相关任务」区直接链到此站内任务模板，模板写明不代发、不承诺流量。"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "bundle:short-video-pack",
+      "title": "短视频创作包",
+      "queryExamples": [
+        "做一条短视频，从选题脚本到字幕",
+        "微信视频号短视频怎么批量做",
+        "给口播视频加字幕",
+        "写一段抖音开头三秒",
+        "AI 文生视频提示词怎么写"
+      ],
+      "topics": [
+        "short-video",
+        "video-script",
+        "video-captions",
+        "douyin",
+        "ai-video-generation"
+      ],
+      "matched": {
+        "usecases": [
+          "usecase:produce-short-wechat-videos-with-openclaw-agents"
+        ],
+        "roles": [
+          "role:marketing/marketing-douyin-strategist",
+          "role:marketing/marketing-short-video-editing-coach",
+          "role:design/design-video-prompt-engineer"
+        ]
+      },
+      "enablers": [
+        {
+          "id": "prompt:ugc-style-tiktok-script-generator-for-gen-z-skincare",
+          "note": "简介为生成 UGC 风格 TikTok 脚本，示例限定 Z 世代护肤品，需改写后使用。"
+        },
+        {
+          "id": "prompt:viral-youtube-shorts-prompt-optimizer",
+          "note": "简介写明按 9:16 竖屏与 15–20 秒优化 Shorts 视频提示词。"
+        },
+        {
+          "id": "prompt:youtube-script-engine-high-retention",
+          "note": "简介为面向 YouTuber 的留存导向脚本，平台是 YouTube 而非国内短视频。"
+        },
+        {
+          "id": "prompt:tiktok-video-style-prompt-generator",
+          "note": "简介为按 TikTok 链接生成可复现该类视频的提示词，偏 AI 生视频。"
+        },
+        {
+          "id": "skillpkg:heygen-com/hyperframes/hyperframes",
+          "note": "技能页描述为用 HTML 渲染成视频，涵盖竖屏等形态。"
+        },
+        {
+          "id": "skillpkg:remotion-dev/skills/remotion-captions",
+          "note": "用例摘要提到用 Remotion 渲染；技能页描述为在 Remotion 项目里做字幕转录与显示。"
+        },
+        {
+          "id": "skillpkg:heygen-com/hyperframes/embedded-captions",
+          "note": "用例 slug 含 captions；技能页描述为给已有口播视频加字幕且不改原片。"
+        },
+        {
+          "id": "gangce.skill:douyin-open",
+          "note": "该岗位详情页「相关技能」区直接链到此站内模板，模板描述为写短视频开头画面与第一句话。"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "bundle:self-media-ops",
+      "title": "自媒体运营",
+      "queryExamples": [
+        "做自媒体怎么每周出选题",
+        "把一次访谈改成多种内容形式",
+        "给公众号和小红书排内容日历",
+        "每周自动调研并起草 newsletter 草稿"
+      ],
+      "topics": [
+        "self-media",
+        "content-strategy",
+        "content-repurposing",
+        "social-media",
+        "newsletter"
+      ],
+      "matched": {
+        "usecases": [
+          "usecase:daily-social-trending-refs",
+          "usecase:interview-repurpose-content-pack",
+          "usecase:weekly-marketing-newsletter-agent"
+        ],
+        "roles": [
+          "role:marketing/marketing-content-creator",
+          "role:marketing/marketing-wechat-official-account",
+          "role:marketing/marketing-social-media-strategist"
+        ]
+      },
+      "enablers": [
+        {
+          "id": "prompt:review-the-social-media-content",
+          "note": "简介为审阅社媒内容，可用于草稿发布前的人审环节。"
+        },
+        {
+          "id": "prompt:youtube-channel-audit-expert",
+          "note": "简介为 YouTube 频道审计与内容缺口识别，平台限定 YouTube。"
+        },
+        {
+          "id": "prompt:gen-z-content-online-sales-prompt-generator",
+          "note": "简介为面向 TikTok、Reels 与线上销售的可复用主提示，偏销售向。"
+        },
+        {
+          "id": "skillpkg:coreyhaines31/marketingskills/social-content",
+          "note": "技能页描述为创作、排期并优化 LinkedIn、X、Instagram、TikTok、Facebook 的社交内容，不含国内平台。"
+        },
+        {
+          "id": "skillpkg:coreyhaines31/marketingskills/content-strategy",
+          "note": "技能页描述为规划选题、主题集群与编辑日历。"
+        },
+        {
+          "id": "gangce.skill:xiaohongshu-note",
+          "note": "该岗位详情页「相关技能」区直接链到此站内模板。"
+        },
+        {
+          "id": "gangce.skill:wechat-outline",
+          "note": "该岗位详情页「相关技能」区直接链到此站内模板。"
+        },
+        {
+          "id": "gangce.mission:tuesday-wechat",
+          "note": "该岗位详情页「相关任务」区直接链到此站内任务模板，模板写明不代发。"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "bundle:wecom-customer-service",
+      "title": "微信/企微客服",
+      "queryExamples": [
+        "把产品 FAQ 接到企业微信里自动应答",
+        "企微客户会话怎么分拣并起草回复",
+        "搭一个微信服务号咨询机器人",
+        "客服回复怎么写得既共情又合规"
+      ],
+      "topics": [
+        "wecom-cs",
+        "wecom",
+        "faq-bot",
+        "ticket-triage",
+        "customer-support"
+      ],
+      "matched": {
+        "usecases": [
+          "usecase:wecom-customer-faq-bot",
+          "usecase:wecom-customer-session-triage-draft",
+          "usecase:coze-wechat-service-bot"
+        ],
+        "roles": [
+          "role:support/support-support-responder",
+          "role:marketing/marketing-private-domain-operator"
+        ]
+      },
+      "enablers": [
+        {
+          "id": "prompt:customer-support-reply-drafter-empathy-policy",
+          "note": "简介为起草既温暖又准确且符合政策的客服回复，对应用例的回复草稿环节。"
+        },
+        {
+          "id": "prompt:customer-complaint-reply-system",
+          "note": "简介为为不满客户设计冷静专业的回复，对应用例的回复草稿环节。"
+        },
+        {
+          "id": "gangce.skill:pool-support-brief",
+          "note": "该岗位详情页「相关技能」区直接链到此站内模板。"
+        },
+        {
+          "id": "gangce.skill:pool-support-review",
+          "note": "该岗位详情页「相关技能」区直接链到此站内模板。"
+        },
+        {
+          "id": "gangce.mission:pool-support-weekly",
+          "note": "该岗位详情页「相关任务」区直接链到此站内任务模板，模板写明到点不会自动运行。"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "bundle:take-role-persona",
+      "title": "带走一个岗位人设",
+      "queryExamples": [
+        "把一个岗位人设带到我的 Cursor 里",
+        "把小红书运营专家的人设复制进 Claude",
+        "我想要一个客服岗位的 Agent 人设",
+        "怎么把岗位库的人设变成项目规则"
+      ],
+      "topics": [
+        "role-persona",
+        "persona-install",
+        "agent-department"
+      ],
+      "matched": {
+        "usecases": [
+          "usecase:solo-company-agent-departments"
+        ],
+        "roles": [
+          "role:marketing/marketing-xiaohongshu-operator",
+          "role:marketing/marketing-douyin-strategist",
+          "role:support/support-support-responder"
+        ]
+      },
+      "enablers": [
+        {
+          "id": "gangce.skill:xiaohongshu-note",
+          "note": "该岗位详情页「相关技能」区直接链到此站内模板。"
+        },
+        {
+          "id": "gangce.skill:douyin-open",
+          "note": "该岗位详情页「相关技能」区直接链到此站内模板，模板描述为写短视频开头画面与第一句话。"
+        },
+        {
+          "id": "gangce.skill:pool-support-brief",
+          "note": "该岗位详情页「相关技能」区直接链到此站内模板。"
+        }
+      ],
+      "status": "draft",
+      "siteLinks": [
+        {
+          "title": "岗位库「带走」说明页（复制 Cursor 规则 / 人设 Markdown）",
+          "url": "https://agents.eastoracle.top/install"
+        }
+      ]
+    }
+  ]
+}

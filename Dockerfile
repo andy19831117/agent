@@ -32,6 +32,12 @@ COPY --from=builder /app/public ./public
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
 
+# On-demand usecase pages are written at runtime:
+# ISR HTML/RSC under .next/server/route-cache, fetch cache under .next/cache.
+# Both must be writable by the nextjs user inside the standalone image.
+RUN mkdir -p .next/cache .next/server/route-cache \
+  && chown -R nextjs:nodejs .next
+
 USER nextjs
 EXPOSE 3000
 CMD ["sh", "-c", "export HOSTNAME=0.0.0.0; exec node server.js"]
